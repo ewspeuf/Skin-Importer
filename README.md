@@ -6,11 +6,9 @@ Standalone Windows tool for importing custom skins and custom capes into **Pixel
 
 ## Quick Start
 
-1. Download **`SkinImporter-Windows.zip`** from the [latest release](https://github.com/ewspeuf/Skin-Importer/releases/latest) and extract it to any folder.
-2. Launch **Pixel Gun 3D PC Edition (`26.19.0`)** and sign in to the lobby.
-3. Double-click **`SkinImporter.exe`** (no Python, Frida, or extra setup required).
-4. Your browser opens `http://127.0.0.1:8788/` automatically.
-5. Drag and drop a skin `.png` or a PlayerLookup skin pack `.zip`, preview it in 3D, and click **Import skin to PG3D**.
+1. Launch **Pixel Gun 3D PC Edition (`26.19.0`)** and sign in to the lobby.
+2. Double-click **`SkinImporter.exe`** (no Python, Frida, or extra setup required).
+3. Drag and drop a skin `.png` or a PlayerLookup skin pack `.zip`, preview it in 3D, and click **Import skin to PG3D**.
 
 ## Supported Formats
 
